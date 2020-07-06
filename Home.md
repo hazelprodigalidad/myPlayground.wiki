@@ -6,10 +6,9 @@
 3. Save the file attachment in the server
 
 ### Multer
-**Multer** is a node.js middleware for handling _multipart/form-data_, which is primarily used for uploading files.
+When a web client uploads a file to a server, it is generally submitted through a form and encoded as multipart/form-data. Multer is middleware for Express and Node.js that makes it easy to handle this multipart/form-data when your users upload files. 
 
-
-### multipart/form_data
+## multipart/form_data
 HTML forms provide three methods of encoding.
 
 application/x-www-form-urlencoded (the default)
